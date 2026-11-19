@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="google-site-verification" content="FJcOwkAWxnNbr6tVvo9fNCkKjWnertHr7V-4kKfgD-I" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Faceless Ops Console</title>
 <style>
@@ -13,56 +12,40 @@
   body{margin:0;background:var(--bg);color:var(--fg);
        font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
   .wrap{max-width:680px;margin:0 auto;padding:64px 16px 96px}
-  h1{font-size:1.9rem;line-height:1.2;margin:0 0 .3em;letter-spacing:-.015em}
-  h2{font-size:1.1rem;margin:2.4em 0 .6em;letter-spacing:-.01em}
-  p,li{color:var(--fg)}
-  .lede{font-size:1.1rem;color:var(--muted);margin:0 0 2em}
-  ul{padding-left:1.1em}
-  li{margin:.4em 0}
+  h1{font-size:1.7rem;line-height:1.2;margin:0 0 .25em;letter-spacing:-.015em}
+  h2{font-size:1.05rem;margin:2.2em 0 .5em;letter-spacing:-.01em}
+  .date{color:var(--muted);margin:0 0 2em;font-size:.92rem}
+  ul{padding-left:1.1em} li{margin:.4em 0}
   a{color:var(--accent)}
   footer{margin-top:3.5em;padding-top:1.4em;border-top:1px solid var(--line);
          color:var(--muted);font-size:.9rem}
-  code{background:rgba(128,128,128,.14);padding:.12em .36em;border-radius:4px;font-size:.9em}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Faceless Ops Console</h1>
-  <p class="lede">A personal desktop tool that publishes a single owner's own
-     short documentary videos to their own YouTube channels.</p>
+  <p class="date">A personal desktop tool that publishes a single owner's own short documentary videos to their own YouTube, Instagram and TikTok accounts.</p>
 
   <h2>What it does</h2>
-  <p>Faceless Ops Console runs entirely on one personal Windows computer. It
-     assembles narrated short documentaries from locally generated scripts,
-     locally synthesised speech and public-domain or openly licensed imagery,
-     then uploads the finished video to a YouTube channel belonging to the
-     person running it.</p>
+  <p>Faceless Ops Console runs entirely on one personal Windows computer. It assembles narrated short documentaries from locally generated scripts, locally synthesised speech and public-domain or openly licensed imagery, then publishes the finished video to accounts belonging to the person running it.</p>
   <ul>
     <li>Builds the video file locally with ffmpeg</li>
-    <li>Writes the title, description and tags locally</li>
-    <li>Uploads the result through the YouTube Data API v3</li>
-    <li>Reads back its own upload quota and channel identity to avoid
-        posting to the wrong channel</li>
+    <li>Writes the title, description, caption and tags locally</li>
+    <li>Uploads to YouTube through the YouTube Data API v3</li>
+    <li>Posts Reels to Instagram through Meta's Instagram API</li>
+    <li>Posts videos to TikTok through TikTok's Content Posting API, after the owner connects their account with Login with TikTok</li>
+    <li>Reads back each account's own identity so a video is never posted to the wrong account</li>
   </ul>
 
   <h2>Who it is for</h2>
-  <p>One person: the owner of the channels. It is not a service, it has no
-     users other than its owner, there is no sign-up, and it does not act on
-     behalf of anyone else.</p>
+  <p>One person: the owner of the accounts. It is not a service, it has no users other than its owner, there is no sign-up, and it does not act on behalf of anyone else.</p>
 
-  <h2>Google data it uses</h2>
-  <p>It requests YouTube scopes so it can upload a video and confirm which
-     channel it is connected to. It does not read anyone else's data. The full
-     detail is in the <a href="privacy.html">privacy policy</a>.</p>
+  <h2>Data it uses</h2>
+  <p>Only what is needed to publish the owner's own videos to the owner's own accounts and to confirm which account is connected. It does not read anyone else's data. The full detail is in the <a href="privacy.html">privacy policy</a>; use is governed by the <a href="terms.html">terms of service</a>.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this application can be sent to the developer contact
-     address listed on its Google OAuth consent screen.</p>
-
-  <footer>
-    Faceless Ops Console &middot; a personal, non-commercial desktop utility
-    &middot; <a href="privacy.html">Privacy policy</a>
-  </footer>
+  <p>Questions about this application can be sent to the developer contact address listed on its Google, Meta and TikTok developer app pages.</p>
+  <footer><a href="index.html">Faceless Ops Console</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></footer>
 </div>
 </body>
 </html>
